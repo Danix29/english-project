@@ -1,5 +1,21 @@
 # SBI — English Learning Platform
 
+<p>
+
+[![Demo en vivo](https://img.shields.io/badge/Live_Demo-danix29.github.io%2Fenglish--project-0EA5E9?style=for-the-badge)](https://danix29.github.io/english-project/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
+</p>
+
+## Capturas
+
+| Inicio | Ejercicios |
+|:---:|:---:|
+| ![Inicio SBI](docs/screenshots/home.png) | ![Ejercicios SBI](docs/screenshots/exercises.png) |
+
 Proyecto web de apoyo para un trabajo de inglés de bachillerato. Lo desarrollé antes de empezar la carrera para ayudar a unas compañeras del instituto que necesitaban una plataforma donde alojar sus ejercicios de inglés de forma ordenada y accesible.
 
 La idea era sencilla: que cualquier alumno pudiera entrar, practicar gramática, vocabulario, comprensión lectora, escritura y listening, y ver las correcciones con explicaciones claras. Sin aplicaciones externas, sin registro, sin complicaciones — solo HTML, CSS y un poco de JavaScript.
@@ -173,3 +189,7 @@ git push origin main
 | **Sofía** | Sección de gramática — reglas, niveles y correcciones |
 | **Inés** | Vocabulario y writing — actividades y guías de escritura |
 
+
+## Licencia
+
+Distribuido bajo la licencia [MIT](LICENSE).
