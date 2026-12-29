@@ -1,24 +1,39 @@
+<div align="center">
+
 # SBI — English Learning Platform
 
+**Plataforma web estática para practicar inglés (gramática, vocabulario, reading, writing y listening) con correcciones guiadas.**
+
 <p>
-
-[![Demo en vivo](https://img.shields.io/badge/Live_Demo-danix29.github.io%2Fenglish--project-0EA5E9?style=for-the-badge)](https://danix29.github.io/english-project/)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-
+  <a href="https://danix29.github.io/english-project/"><img src="https://img.shields.io/badge/Live_Demo-danix29.github.io%2Fenglish--project-B89B5E?style=for-the-badge&labelColor=1B1712" alt="Live Demo" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-B89B5E?style=for-the-badge&labelColor=1B1712" alt="License MIT" /></a>
 </p>
 
-## Capturas
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GitHub_Pages-Live-10B981?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+</p>
 
-| Inicio | Ejercicios |
-|:---:|:---:|
-| ![Inicio SBI](docs/screenshots/home.png) | ![Ejercicios SBI](docs/screenshots/exercises.png) |
+</div>
 
-Proyecto web de apoyo para un trabajo de inglés de bachillerato. Lo desarrollé antes de empezar la carrera para ayudar a unas compañeras del instituto que necesitaban una plataforma donde alojar sus ejercicios de inglés de forma ordenada y accesible.
+---
 
-La idea era sencilla: que cualquier alumno pudiera entrar, practicar gramática, vocabulario, comprensión lectora, escritura y listening, y ver las correcciones con explicaciones claras. Sin aplicaciones externas, sin registro, sin complicaciones — solo HTML, CSS y un poco de JavaScript.
+## 📸 Capturas
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+  <img src="docs/screenshots/home.png" alt="Portada SBI English Learning Platform" width="100%" /><br />
+  <sub><b>Portada</b> · navegación por 5 áreas y 3 niveles</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <img src="docs/screenshots/exercises.png" alt="Sección de ejercicios interactivos" width="100%" /><br />
+  <sub><b>Ejercicios</b> · práctica guiada con explicaciones paso a paso</sub>
+</td>
+</tr>
+</table>
 
 ---
 
